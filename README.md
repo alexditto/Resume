@@ -1,6 +1,6 @@
 # ALEXANDER DITTO
 
-**Lead Full-Stack Engineer** · Laravel · TypeScript · React
+**Lead Engineer** · Laravel · TypeScript · React
 
 St. Louis, MO | 636-253-2628 | alexdittocareer@gmail.com | [github.com/alexditto](https://github.com/alexditto) | [linkedin.com/in/alexdittodev](https://linkedin.com/in/alexdittodev) | [coffer-dnd.com](https://coffer-dnd.com)
 
