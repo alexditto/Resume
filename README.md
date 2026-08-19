@@ -42,7 +42,7 @@ Full-stack engineer with 6+ years building and operating production Laravel appl
 - Architected and operate the **Customer and Franchise Portals** serving 3,600 users and 1,500 Franchise Owners, and built **Infinite Pipeline**, an event-driven Laravel application for a sister company where appointment-created events fan out to listeners that process payments and notify users unattended — growing recurring revenue from $300 to $2,000 per month.
 - Shipped a **retrieval-augmented (RAG) assistant** inside the NetSuite Maps platform, letting non-technical staff query map functionality in natural language instead of consulting documentation — increasing adoption and reducing help desk inquiries.
 
-### Software Developer | ATIS Elevator Inspections — St. Louis, MO
+### Software Developer | ATIS Elevator Inspections — Remote (St. Louis, MO)
 *Feb 2020 – Jul 2022*
 
 - Built an automated proposal platform combining 1,000+ data points across five NetSuite record types, scaling output from under 40 to **3,000+ proposals per month** — an estimated $1.8M in added sales.
